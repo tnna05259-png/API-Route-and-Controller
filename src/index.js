@@ -7,9 +7,6 @@ import courseRoutes from "./routes/courses.routes.js";
 
 app.use(express.json());
 
-app.get("/", (req, res) => {
-  res.send("Hello World");
-});
 
 app.use("/students",studentRoutes);
 app.use("/course", courseRoutes);

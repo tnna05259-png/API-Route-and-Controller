@@ -4,7 +4,7 @@ export const getAllStudents = (req, res) => {
   // const {major, color} = req.query;
   // res.send(`Get all students ${major}  ${color}` );
   const students = [
-    {id: 1, name: "Neptune", major: "CS", year: 2},
+    {id: 1, name: "Ton", major: "CS", year: 2},
     {id: 2, name: "Book", major: "Art", year: 3},
     {id: 3, name: "Wa", major: "Math", year: 4}
   ];
